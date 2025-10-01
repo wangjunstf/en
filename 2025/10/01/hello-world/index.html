@@ -4,18 +4,21 @@
   <meta charset="utf-8">
   
   
-  <title>Hello World JUN | Hexo</title>
+  <title>The Relationship Between Left-Associativity, Right-Associativity, and Operator Precedence in C++ | Hexo</title>
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <meta name="description" content="Welcome to Hexo! This is your very first post. Check documentation for more info. If you get any problems when using Hexo, you can find the answer in troubleshooting or you can ask me on GitHub. Quick">
+  <meta name="description" content="What is Associativity?Associativity determines the order of evaluation when multiple operators of the same precedence appear in the same expression. It mainly resolves two situations:">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Hello World JUN">
+<meta property="og:title" content="The Relationship Between Left-Associativity, Right-Associativity, and Operator Precedence in C++">
 <meta property="og:url" content="http://example.com/2025/10/01/hello-world/index.html">
 <meta property="og:site_name" content="Hexo">
-<meta property="og:description" content="Welcome to Hexo! This is your very first post. Check documentation for more info. If you get any problems when using Hexo, you can find the answer in troubleshooting or you can ask me on GitHub. Quick">
+<meta property="og:description" content="What is Associativity?Associativity determines the order of evaluation when multiple operators of the same precedence appear in the same expression. It mainly resolves two situations:">
 <meta property="og:locale" content="en_US">
-<meta property="article:published_time" content="2025-10-01T07:55:49.121Z">
-<meta property="article:modified_time" content="2025-10-01T08:05:21.303Z">
+<meta property="article:published_time" content="2025-10-01T03:20:02.000Z">
+<meta property="article:modified_time" content="2025-10-01T09:30:07.852Z">
 <meta property="article:author" content="John Doe">
+<meta property="article:tag" content="left-associativity">
+<meta property="article:tag" content="operator-precedence">
+<meta property="article:tag" content="right-associativity">
 <meta name="twitter:card" content="summary">
   
     <link rel="alternate" href="/atom.xml" title="Hexo" type="application/atom+xml">
@@ -76,9 +79,13 @@
         <section id="main"><article id="post-hello-world" class="h-entry article article-type-post" itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
   <div class="article-meta">
     <a href="/2025/10/01/hello-world/" class="article-date">
-  <time class="dt-published" datetime="2025-10-01T07:55:49.121Z" itemprop="datePublished">2025-10-01</time>
+  <time class="dt-published" datetime="2025-10-01T03:20:02.000Z" itemprop="datePublished">2025-10-01</time>
 </a>
     
+  <div class="article-category">
+    <a class="article-category-link" href="/categories/cpp/">cpp</a>
+  </div>
+
   </div>
   <div class="article-inner">
     
@@ -87,7 +94,7 @@
         
   
     <h1 class="p-name article-title" itemprop="headline name">
-      Hello World JUN
+      The Relationship Between Left-Associativity, Right-Associativity, and Operator Precedence in C++
     </h1>
   
 
@@ -95,27 +102,330 @@
     
     <div class="e-content article-entry" itemprop="articleBody">
       
-        <p>Welcome to <a target="_blank" rel="noopener" href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a target="_blank" rel="noopener" href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a target="_blank" rel="noopener" href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a target="_blank" rel="noopener" href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p>
-<h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo new <span class="string">&quot;My New Post&quot;</span></span><br></pre></td></tr></table></figure>
-
-<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/writing.html">Writing</a></p>
-<h3 id="Run-server"><a href="#Run-server" class="headerlink" title="Run server"></a>Run server</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo server</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/server.html">Server</a></p>
-<h3 id="Generate-static-files"><a href="#Generate-static-files" class="headerlink" title="Generate static files"></a>Generate static files</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo generate</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/generating.html">Generating</a></p>
-<h3 id="Deploy-to-remote-sites"><a href="#Deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>Deploy to remote sites</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo deploy</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>
+        <h3 id="What-is-Associativity"><a href="#What-is-Associativity" class="headerlink" title="What is Associativity?"></a>What is Associativity?</h3><p><strong>Associativity</strong> determines the order of evaluation when <strong>multiple operators of the same precedence</strong> appear in the same expression.</p>
+<p>It mainly resolves two situations:</p>
+<span id="more"></span>
+<ul>
+<li><strong>Left-to-right associativity (left associative)</strong>: evaluate from left to right.</li>
+<li><strong>Right-to-left associativity (right associative)</strong>: evaluate from right to left.</li>
+</ul>
+<hr>
+<h3 id="Left-Associativity"><a href="#Left-Associativity" class="headerlink" title="Left Associativity"></a>Left Associativity</h3><p>Most operators are <strong>left associative</strong>. This means the evaluation starts from the <strong>leftmost</strong> side of the expression.</p>
+<p><strong>Example: <code>a - b - c</code></strong></p>
+<ul>
+<li>The operator <code>-</code> is left associative.</li>
+<li>It is interpreted as <code>(a - b) - c</code>.</li>
+<li>First compute <code>a - b</code>, then subtract <code>c</code> from the result.</li>
+</ul>
+<p><strong>Other examples of left associative operators:</strong></p>
+<ul>
+<li><code>a + b + c</code> → <code>(a + b) + c</code></li>
+<li><code>a * b * c</code> → <code>(a * b) * c</code></li>
+<li><code>a / b / c</code> → <code>(a / b) / c</code></li>
+<li><code>a &amp;&amp; b &amp;&amp; c</code> → <code>(a &amp;&amp; b) &amp;&amp; c</code></li>
+</ul>
+<hr>
+<h3 id="Right-Associativity"><a href="#Right-Associativity" class="headerlink" title="Right Associativity"></a>Right Associativity</h3><p>A few operators are <strong>right associative</strong>. This means the evaluation starts from the <strong>rightmost</strong> side of the expression.</p>
+<p><strong>Example 1: <code>a = b = c</code></strong></p>
+<ul>
+<li>The operator <code>=</code> is right associative.</li>
+<li>It is interpreted as <code>a = (b = c)</code>.</li>
+<li>First compute <code>b = c</code>, then assign the result (the value of <code>c</code>) to <code>a</code>.</li>
+</ul>
+<p><strong>Example 2: <code>*p++</code></strong></p>
+<ul>
+<li>Here <code>*</code> and <code>++</code> (postfix) have the same precedence, but they are right associative.</li>
+<li>It is interpreted as <code>*(p++)</code>, not <code>(*p)++</code>.</li>
+<li>First <code>p++</code> is executed, then the dereference is applied to the original address.</li>
+</ul>
+<p><strong>Other examples of right associative operators:</strong></p>
+<ul>
+<li><code>!~a</code> → <code>!(~a)</code> (unary operators)</li>
+<li><code>a ? b : c ? d : e</code> → <code>a ? b : (c ? d : e)</code> (conditional operator)</li>
+</ul>
+<hr>
+<h3 id="Relation-Between-Associativity-and-Precedence"><a href="#Relation-Between-Associativity-and-Precedence" class="headerlink" title="Relation Between Associativity and Precedence"></a>Relation Between Associativity and Precedence</h3><p>This is a key distinction:</p>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Precedence</th>
+<th>Associativity</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Problem it solves</strong></td>
+<td>Which operator is applied first among <em>different</em> operators?</td>
+<td>Which operator is applied first among <em>same precedence</em> operators?</td>
+</tr>
+<tr>
+<td><strong>Analogy</strong></td>
+<td>Multiplication vs addition: multiplication first</td>
+<td>Multiple additions: evaluate left to right</td>
+</tr>
+<tr>
+<td><strong>Example</strong></td>
+<td><code>a + b * c</code> → <code>a + (b * c)</code></td>
+<td><code>a + b + c</code> → <code>(a + b) + c</code></td>
+</tr>
+</tbody></table>
+<p><strong>Summary of relation:</strong></p>
+<ol>
+<li><strong>Precedence first</strong>: determine which operators bind first.</li>
+<li><strong>Associativity second</strong>: when precedence alone cannot decide (operators of the same level), associativity determines order.</li>
+</ol>
+<hr>
+<h3 id="Classic-Example-Analysis"><a href="#Classic-Example-Analysis" class="headerlink" title="Classic Example Analysis"></a>Classic Example Analysis</h3><p><code>x = a + b * c &gt; d &amp;&amp; e || f</code></p>
+<ol>
+<li><strong>Highest precedence</strong>: <code>*</code> → <code>b * c</code></li>
+<li><strong>Next</strong>: <code>+</code> → <code>a + (b * c)</code></li>
+<li><strong>Next</strong>: <code>&gt;</code> → <code>(a + b * c) &gt; d</code></li>
+<li><strong>Next</strong>: <code>&amp;&amp;</code> → <code>((a + b * c) &gt; d) &amp;&amp; e</code></li>
+<li><strong>Next</strong>: <code>||</code> (left associative) → <code>[((a + b * c) &gt; d) &amp;&amp; e] || f</code></li>
+<li><strong>Lowest precedence</strong>: <code>=</code> (right associative) → <code>x = ([((a + b * c) &gt; d) &amp;&amp; e] || f)</code></li>
+</ol>
+<p>Final equivalent expression:<br><code>x = ( ( (a + (b * c)) &gt; d ) &amp;&amp; e ) || f )</code></p>
+<hr>
+<h3 id="Key-Takeaways"><a href="#Key-Takeaways" class="headerlink" title="Key Takeaways"></a>Key Takeaways</h3><ul>
+<li><strong>Precedence</strong> solves “multiplication before addition.”</li>
+<li><strong>Associativity</strong> solves “how to group operators of the same kind.”</li>
+<li>When unsure, <strong>use parentheses</strong> to ensure expressions are evaluated as intended.</li>
+</ul>
+<hr>
+<h3 id="Operator-Precedence-Table"><a href="#Operator-Precedence-Table" class="headerlink" title="Operator Precedence Table"></a>Operator Precedence Table</h3><table>
+<thead>
+<tr>
+<th>Precedence</th>
+<th>Operators</th>
+<th>Description</th>
+<th>Associativity</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td><code>::</code></td>
+<td>Scope resolution</td>
+<td>Left to right</td>
+</tr>
+<tr>
+<td>2</td>
+<td><code>a++</code> <code>a--</code></td>
+<td>Postfix inc&#x2F;dec</td>
+<td>Left to right</td>
+</tr>
+<tr>
+<td></td>
+<td><code>type()</code> <code>type{}</code></td>
+<td>Functional cast</td>
+<td>Left to right</td>
+</tr>
+<tr>
+<td></td>
+<td><code>a()</code></td>
+<td>Function call</td>
+<td>Left to right</td>
+</tr>
+<tr>
+<td></td>
+<td><code>a[]</code></td>
+<td>Subscript</td>
+<td>Left to right</td>
+</tr>
+<tr>
+<td></td>
+<td><code>.</code> <code>-&gt;</code></td>
+<td>Member access</td>
+<td>Left to right</td>
+</tr>
+<tr>
+<td>3</td>
+<td><code>++a</code> <code>--a</code></td>
+<td>Prefix inc&#x2F;dec</td>
+<td>Right to left</td>
+</tr>
+<tr>
+<td></td>
+<td><code>+a</code> <code>-a</code></td>
+<td>Unary plus&#x2F;minus</td>
+<td>Right to left</td>
+</tr>
+<tr>
+<td></td>
+<td><code>!</code> <code>~</code></td>
+<td>Logical&#x2F;bitwise not</td>
+<td>Right to left</td>
+</tr>
+<tr>
+<td></td>
+<td><code>(type)</code></td>
+<td>C-style cast</td>
+<td>Right to left</td>
+</tr>
+<tr>
+<td></td>
+<td><code>*a</code></td>
+<td>Dereference</td>
+<td>Right to left</td>
+</tr>
+<tr>
+<td></td>
+<td><code>&amp;a</code></td>
+<td>Address-of</td>
+<td>Right to left</td>
+</tr>
+<tr>
+<td></td>
+<td><code>sizeof</code></td>
+<td>Sizeof</td>
+<td>Right to left</td>
+</tr>
+<tr>
+<td></td>
+<td><code>new</code> <code>new[]</code> <code>delete</code> <code>delete[]</code></td>
+<td>Dynamic memory</td>
+<td>Right to left</td>
+</tr>
+<tr>
+<td>4</td>
+<td><code>.*</code> <code>-&gt;*</code></td>
+<td>Member pointer access</td>
+<td>Left to right</td>
+</tr>
+<tr>
+<td>5</td>
+<td><code>*</code> <code>/</code> <code>%</code></td>
+<td>Multiplication&#x2F;div&#x2F;mod</td>
+<td>Left to right</td>
+</tr>
+<tr>
+<td>6</td>
+<td><code>+</code> <code>-</code></td>
+<td>Addition&#x2F;subtraction</td>
+<td>Left to right</td>
+</tr>
+<tr>
+<td>7</td>
+<td><code>&lt;&lt;</code> <code>&gt;&gt;</code></td>
+<td>Bit shift left&#x2F;right</td>
+<td>Left to right</td>
+</tr>
+<tr>
+<td>8</td>
+<td><code>&lt;=&gt;</code></td>
+<td>Three-way comparison (C++20)</td>
+<td>Left to right</td>
+</tr>
+<tr>
+<td>9</td>
+<td><code>&lt;</code> <code>&lt;=</code> <code>&gt;</code> <code>&gt;=</code></td>
+<td>Relational operators</td>
+<td>Left to right</td>
+</tr>
+<tr>
+<td>10</td>
+<td><code>==</code> <code>!=</code></td>
+<td>Equality operators</td>
+<td>Left to right</td>
+</tr>
+<tr>
+<td>11</td>
+<td><code>&amp;</code></td>
+<td>Bitwise AND</td>
+<td>Left to right</td>
+</tr>
+<tr>
+<td>12</td>
+<td><code>^</code></td>
+<td>Bitwise XOR</td>
+<td>Left to right</td>
+</tr>
+<tr>
+<td>13</td>
+<td><code>|</code></td>
+<td>Bitwise OR</td>
+<td>Left to right</td>
+</tr>
+<tr>
+<td>14</td>
+<td><code>&amp;&amp;</code></td>
+<td>Logical AND</td>
+<td>Left to right</td>
+</tr>
+<tr>
+<td>15</td>
+<td><code>||</code></td>
+<td>Logical OR</td>
+<td>Left to right</td>
+</tr>
+<tr>
+<td>16</td>
+<td><code>?:</code></td>
+<td>Conditional operator</td>
+<td>Right to left</td>
+</tr>
+<tr>
+<td></td>
+<td><code>=</code></td>
+<td>Assignment</td>
+<td>Right to left</td>
+</tr>
+<tr>
+<td></td>
+<td><code>+=</code> <code>-=</code> <code>*=</code> <code>/=</code> <code>%=</code></td>
+<td>Compound assignment</td>
+<td>Right to left</td>
+</tr>
+<tr>
+<td></td>
+<td><code>&lt;&lt;=</code> <code>&gt;&gt;=</code></td>
+<td>Shift compound assignment</td>
+<td>Right to left</td>
+</tr>
+<tr>
+<td></td>
+<td><code>&amp;=</code> <code>^=</code> <code>|=</code></td>
+<td>Bitwise compound assignment</td>
+<td>Right to left</td>
+</tr>
+<tr>
+<td>17</td>
+<td><code>,</code></td>
+<td>Comma operator</td>
+<td>Left to right</td>
+</tr>
+</tbody></table>
+<hr>
+<h3 id="Important-Notes"><a href="#Important-Notes" class="headerlink" title="Important Notes"></a><strong>Important Notes</strong></h3><ol>
+<li><p><strong>Associativity</strong>:</p>
+<ul>
+<li>Most operators are left to right.</li>
+<li>Unary, assignment, and conditional operators are right to left.</li>
+</ul>
+</li>
+<li><p><strong>Memory tips</strong>:</p>
+<ul>
+<li>Arithmetic &gt; Shift &gt; Comparison &gt; Bitwise &gt; Logical &gt; Conditional &gt; Assignment &gt; Comma</li>
+<li>Unary operators have very high precedence.</li>
+<li>Postfix &gt; Prefix</li>
+</ul>
+</li>
+<li><p><strong>Best practice</strong>:</p>
+<ul>
+<li>Use parentheses when in doubt.</li>
+<li>Avoid overly complex expressions.</li>
+</ul>
+</li>
+</ol>
 
       
     </div>
     <footer class="article-footer">
-      <a data-url="http://example.com/2025/10/01/hello-world/" data-id="cuid_C_joi8GCXoAWtOQQAwf1" data-title="Hello World JUN" class="article-share-link"><span class="fa fa-share">Share</span></a>
+      <a data-url="http://example.com/2025/10/01/hello-world/" data-id="cuidAqJQx9hU09YLeX7uifL1B" data-title="The Relationship Between Left-Associativity, Right-Associativity, and Operator Precedence in C++" class="article-share-link"><span class="fa fa-share">Share</span></a>
       
       
       
+  <ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/left-associativity/" rel="tag">left-associativity</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/operator-precedence/" rel="tag">operator-precedence</a></li><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/right-associativity/" rel="tag">right-associativity</a></li></ul>
+
     </footer>
   </div>
   
@@ -129,12 +439,33 @@
           <aside id="sidebar">
   
     
+  <div class="widget-wrap">
+    <h3 class="widget-title">Categories</h3>
+    <div class="widget">
+      <ul class="category-list"><li class="category-list-item"><a class="category-list-link" href="/categories/cpp/">cpp</a></li></ul>
+    </div>
+  </div>
+
 
   
     
+  <div class="widget-wrap">
+    <h3 class="widget-title">Tags</h3>
+    <div class="widget">
+      <ul class="tag-list" itemprop="keywords"><li class="tag-list-item"><a class="tag-list-link" href="/tags/left-associativity/" rel="tag">left-associativity</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/operator-precedence/" rel="tag">operator-precedence</a></li><li class="tag-list-item"><a class="tag-list-link" href="/tags/right-associativity/" rel="tag">right-associativity</a></li></ul>
+    </div>
+  </div>
+
 
   
     
+  <div class="widget-wrap">
+    <h3 class="widget-title">Tag Cloud</h3>
+    <div class="widget tagcloud">
+      <a href="/tags/left-associativity/" style="font-size: 10px;">left-associativity</a> <a href="/tags/operator-precedence/" style="font-size: 10px;">operator-precedence</a> <a href="/tags/right-associativity/" style="font-size: 10px;">right-associativity</a>
+    </div>
+  </div>
+
   
     
   <div class="widget-wrap">
@@ -153,7 +484,7 @@
       <ul>
         
           <li>
-            <a href="/2025/10/01/hello-world/">Hello World JUN</a>
+            <a href="/2025/10/01/hello-world/">The Relationship Between Left-Associativity, Right-Associativity, and Operator Precedence in C++</a>
           </li>
         
       </ul>
